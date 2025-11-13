@@ -1,5 +1,27 @@
 # Học Auto Test Với thư viện Cypress
 
+## Cypress là gì?
+- Cypress là framework testing end-to-end (E2E) cho web applications, viết bằng JavaScript. Nó chạy trực tiếp trong browser, cho phép test nhanh, đáng tin cậy và dễ debug.
+
+## Cài đặt
+```
+npm install cypress --save-dev
+# hoặc
+yarn add cypress --dev
+
+# Mở Cypress lần đầu
+npx cypress open
+```
+
+## Cấu trúc project
+```
+cypress/
+├── e2e/              # Test files (.cy.js)
+├── fixtures/         # Test data (JSON)
+├── support/          # Custom commands, helpers
+└── cypress.config.js # Configuration
+```
+
 ### Navigation & Querying:
 ```bash
 cy.visit(url) - Truy cập URL
